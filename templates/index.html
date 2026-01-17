@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="../static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="page">
+    <header class="topbar">
+        <h1>Weatherly</h1>
+        <form method="POST">
+            <input type="text" name="city" placeholder="Search city..." required>
+            <button>Search</button>
+        </form>
+    </header>
+
+    {% if weather %}
+    <section class="glass-panel">
+        {% if weather.error %}
+            <p class="error">{{ weather.error }}</p>
+        {% else %}
+            <h2>{{ weather.city }}, {{ weather.country }}</h2>
+            <div class="main-info">
+                <img src="http://openweathermap.org/img/wn/{{ weather.icon }}@2x.png">
+                <span>{{ weather.temperature }}°C</span>
+            </div>
+            <p class="desc">{{ weather.description }}</p>
+
+            <div class="stats">
+                <div>Humidity<br><b>{{ weather.humidity }}%</b></div>
+                <div>Wind<br><b>{{ weather.wind_speed }} m/s</b></div>
+            </div>
+        {% endif %}
+    </section>
+    {% endif %}
+</div>
+
+</body>
+</html>

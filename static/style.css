@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(120deg, #1d2671, #c33764);
+    color: white;
+}
+
+.page {
+    padding: 40px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.topbar input {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.topbar button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.glass-panel {
+    width: 700px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.main-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 3rem;
+}
+
+.stats {
+    display: flex;
+    gap: 60px;
+    margin-top: 30px;
+}
